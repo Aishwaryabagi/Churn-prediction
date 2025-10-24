@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Churn Prediction App</title>
+    <style>
+        body { font-family: Arial; background: #f0f4f8; padding: 40px; text-align: center; }
+        form { background: white; padding: 25px; border-radius: 10px; width: 350px; margin: auto; }
+        input { margin: 5px; padding: 8px; width: 90%; border: 1px solid #ccc; border-radius: 5px; }
+        button { padding: 10px 20px; background: #007BFF; color: white; border: none; border-radius: 5px; cursor: pointer; }
+        h2 { color: #333; }
+    </style>
+</head>
+<body>
+    <h2>Customer Churn Prediction</h2>
+    <form action="/predict" method="post">
+        <input type="text" name="gender" placeholder="Gender (0 or 1)" required><br>
+        <input type="number" name="age" placeholder="Age" required><br>
+        <input type="number" name="tenure" placeholder="Tenure (years)" required><br>
+        <input type="number" name="balance" placeholder="Balance" required><br>
+        <input type="number" name="num_of_products" placeholder="Number of Products" required><br>
+        <input type="number" name="has_cr_card" placeholder="Has Credit Card (0 or 1)" required><br>
+        <input type="number" name="is_active_member" placeholder="Active Member (0 or 1)" required><br>
+        <input type="number" name="estimated_salary" placeholder="Estimated Salary" required><br>
+        <button type="submit">Predict</button>
+    </form>
+
+    <h3>{{ prediction_text }}</h3>
+</body>
+</html>
