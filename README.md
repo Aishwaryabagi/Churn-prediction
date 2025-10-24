@@ -2,14 +2,7 @@
 
 A web application that predicts whether a customer is likely to churn (leave a company) based on their account and usage information. Built using Python, Flask, and a trained Machine Learning model.
 
----
 
-## 🔗 Live Demo
-Try the app online: [Churn Prediction App](YOUR_RENDER_LINK_HERE)
-
-> Replace `YOUR_RENDER_LINK_HERE` with your actual Render URL.
-
----
 
 ## 🧾 Project Description
 This project uses a trained Machine Learning model to predict customer churn. The app takes input such as customer demographics, account information, and service usage details, and outputs whether the customer is likely to stay or churn.
